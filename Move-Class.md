@@ -16,7 +16,7 @@ This class does not need to interface with Python code.
 * Ternary constructor. Called by `get_move_from_id` to construct place moves.
 * Quaternary constructor. Called by `get_move_from_id` to construct move moves.
 
-Functions:
+## Functions:
 * `get_move_from_id`. Converts integer to a `Move` object. Used to apply moves to a game.
 * `encode_place`. Returns integer representing place move. Used when enumerating legal moves.
 * `encode_move`. Returns integer representing move move. Used when enumerating legal moves.

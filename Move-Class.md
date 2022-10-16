@@ -3,12 +3,12 @@ The move class is a lightweight class representing moves in Corintho. There are 
 This class does not need to interface with Python code.
 
 Attributes
-* mtype: boolean. `true` for place moves and `false` for move moves.
-* ptype: integer. The piece of a place move. `0` for bases, `1` for columns, and `2` for capitals.
-* row1: integer. Row of placement in place moves and row of the starting space in move moves.
-* col1: integer. Column of placement in place moves and column the starting space in move moves.
-* row2: integer. Row of the destination space in move moves.
-* col2: integer. Column of the destination space in move moves.
+* `mtype`: boolean. `true` for place moves and `false` for move moves.
+* `ptype`: integer. The piece of a place move. `0` for bases, `1` for columns, and `2` for capitals.
+* `row1`: integer. Row of placement in place moves and row of the starting space in move moves.
+* `col1`: integer. Column of placement in place moves and column the starting space in move moves.
+* `row2`: integer. Row of the destination space in move moves.
+* `col2`: integer. Column of the destination space in move moves.
 
 Methods:
 * Ternary constructor. Called by `get_move_from_id` to construct place moves.
